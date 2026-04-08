@@ -10,12 +10,7 @@ value of the global variable __name__.
 
 def fibonacci_at_position(position):
     """Return Fibonacci number at specified position"""
-    current_position = 0
-    previous_number, current_number = 0, 1
-    while current_position < position:
-        current_position += 1
-        previous_number, current_number = current_number, previous_number + current_number
-    return previous_number
+    pass
 
 
 def fibonacci_smaller_than(limit):
